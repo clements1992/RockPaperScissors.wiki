@@ -46,8 +46,8 @@ As this is a simpler game than App05, students can get 80% by implementing the m
 *An live demonstration or video example of loosing the game*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. The game doesn't ask for the users name
+2. The game should allow two people to play, rather than one and the computer
+3. The game doesn't have a high score table
+4. The game only offers three rounds, the user should be able to extend or decrease that
+5. The game has little colour and a limited GUI
