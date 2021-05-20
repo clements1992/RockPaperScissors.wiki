@@ -37,6 +37,10 @@ As this is a simpler game than App05, students can get 80% by implementing the m
 ## Game Testing
 ### Screen Shots (20 Marks)
 *At least 4 screen shots Game start, middle and ending (win and lose)*
+https://github.com/clements1992/RockPaperScissors/blob/master/RPS/Testing%20Images/draw.jpg
+https://github.com/clements1992/RockPaperScissors/blob/master/RPS/Testing%20Images/win.jpg
+https://github.com/clements1992/RockPaperScissors/blob/master/RPS/Testing%20Images/loss.jpg
+https://github.com/clements1992/RockPaperScissors/blob/master/RPS/Testing%20Images/overallwin.jpg
 ### Game Walkthrough (20 Marks awarded in Testing)
 *A live demonstration or video of winning the game*
 *An live demonstration or video example of loosing the game*
