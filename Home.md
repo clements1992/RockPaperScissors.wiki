@@ -44,6 +44,7 @@ As this is a simpler game than App05, students can get 80% by implementing the m
 ### Game Walkthrough (20 Marks awarded in Testing)
 *A live demonstration or video of winning the game*
 *An live demonstration or video example of loosing the game*
+https://youtu.be/10aPpho-LfU
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. The game doesn't ask for the users name
